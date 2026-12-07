@@ -11,13 +11,13 @@ func (p *Shift) Create(a crud.CurrentUser, tx crud.Tx, m *Module) (crud.RuleAnsw
 	_, found, err := firstRow(tx, func() model.Model { return &Shift{} },
 		storage.Eq(Shift_.CashierId, a.UserID), storage.Eq(Shift_.Status, ShiftOpen))
 	if err != nil {
-		return 0, err
+		return crud.RuleAnswer{}, err
 	}
 	if found {
-		return 0, ErrShiftAlreadyOpen
+		return crud.RuleAnswer{}, ErrShiftAlreadyOpen
 	}
 	p.CashierId = a.UserID
 	p.Status = ShiftOpen
 	p.OpenedAt = time.NowUnix()
-	return crud.ApplyAndPublish, nil
+	return crud.ApplyAndPublish(), nil
 }
