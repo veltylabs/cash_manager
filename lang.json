@@ -1,12 +1,17 @@
 {
   "languages": ["es", "zh", "hi", "ar", "pt", "fr", "de", "ru"],
   "keys": {
+    "Cash register": ["Caja", "收银台", "कैश रजिस्टर", "صندوق النقد", "Caixa", "Caisse", "Kasse", "Касса"],
+    "Cash shift management, cash register opening and closing, and financial fact audits.": ["Gestión de turnos de caja, apertura y cierre, y auditoría de movimientos.", "收银班次管理、开闭班及财务记录审计。", "कैश शिफ्ट प्रबंधन, कैश रजिस्टर खोलना-बंद करना और वित्तीय ऑडिट।", "إدارة مناوبات الصندوق وفتحه وإغلاقه وتدقيق الحركات المالية.", "Gestão de turnos de caixa, abertura e fechamento e auditoria financeira.", "Gestion des postes de caisse, ouverture, clôture et audit financier.", "Kassenschichtverwaltung, Öffnen und Schließen sowie Finanzprüfung.", "Управление кассовыми сменами, открытие и закрытие кассы и аудит операций."],
     "Counted cash": ["Efectivo contado", "清点现金", "गिना गया नकद", "النقد المحسوب", "Dinheiro contado", "Espèces comptées", "Gezähltes Bargeld", "Подсчитанные наличные"],
     "Expected cash": ["Efectivo esperado", "预期现金", "अपेक्षित नकद", "النقد المتوقع", "Dinheiro esperado", "Espèces attendues", "Erwartetes Bargeld", "Ожидаемые наличные"],
-    "a shift is already open for this cashier": ["", "", "", "", "", "", "", ""],
+    "a shift is already open for this cashier": ["ya hay un turno abierto para este cajero", "该收银员已有打开的班次", "इस कैशियर की एक शिफ्ट पहले से खुली है", "توجد مناوبة مفتوحة بالفعل لهذا الصراف", "já existe um turno aberto para este operador", "une session est déjà ouverte pour ce caissier", "für diese Kassenkraft ist bereits eine Schicht geöffnet", "у этого кассира уже открыта смена"],
     "actor": ["actor", "操作者", "कर्ता", "الفاعل", "ator", "acteur", "Akteur", "субъект"],
     "at": ["en", "于", "पर", "في", "em", "à", "um", "в"],
-    "cash_manager: cannot read the request": ["", "", "", "", "", "", "", ""],
+    "cash_manager: cannot read the request": ["cash_manager: no se pudo leer la solicitud", "cash_manager：无法读取请求", "cash_manager: अनुरोध पढ़ा नहीं जा सका", "cash_manager: تعذّرت قراءة الطلب", "cash_manager: não foi possível ler a solicitação", "cash_manager : impossible de lire la requête", "cash_manager: Anfrage konnte nicht gelesen werden", "cash_manager: не удалось прочитать запрос"],
+    "cash_manager: from and to are required. Send both dates of the range.": ["cash_manager: se requieren desde y hasta. Envía ambas fechas del rango.", "cash_manager：必须提供起止日期。请发送范围的两个日期。", "cash_manager: प्रारंभ और अंत तिथि आवश्यक हैं। सीमा की दोनों तिथियाँ भेजें।", "cash_manager: تاريخ البداية والنهاية مطلوبان. أرسل كلا التاريخين.", "cash_manager: início e fim são obrigatórios. Envie as duas datas do intervalo.", "cash_manager : les dates de début et de fin sont requises. Envoyez les deux dates.", "cash_manager: Von und Bis sind erforderlich. Sende beide Daten des Zeitraums.", "cash_manager: требуются даты начала и конца. Укажите обе даты диапазона."],
+    "cash_manager: that field cannot be changed. Send only closing_cash_counted when closing a shift.": ["cash_manager: ese campo no se puede cambiar. Envía solo closing_cash_counted al cerrar un turno.", "cash_manager：该字段无法修改。闭班时请仅发送 closing_cash_counted。", "cash_manager: यह फ़ील्ड नहीं बदला जा सकता। शिफ्ट बंद करते समय केवल closing_cash_counted भेजें।", "cash_manager: لا يمكن تغيير هذا الحقل. أرسل closing_cash_counted فقط عند إغلاق المناوبة.", "cash_manager: este campo não pode ser alterado. Envie apenas closing_cash_counted ao fechar o turno.", "cash_manager : ce champ ne peut pas être modifié. Envoyez uniquement closing_cash_counted à la clôture.", "cash_manager: dieses Feld kann nicht geändert werden. Sende beim Schließen nur closing_cash_counted.", "cash_manager: это поле нельзя изменить. При закрытии смены передавайте только closing_cash_counted."],
+    "cash_manager: that shift belongs to another cashier, so it was not changed. Close only the shift you opened.": ["cash_manager: ese turno pertenece a otro cajero, no se modificó. Cierra solo el turno que abriste.", "cash_manager：该班次属于其他收银员，未做修改。请仅关闭您自己打开的班次。", "cash_manager: यह शिफ्ट किसी अन्य कैशियर की है, बदलाव नहीं हुआ। केवल अपनी खोली शिफ्ट बंद करें।", "cash_manager: هذه المناوبة تخص صرافاً آخر ولم تتغير. أغلق المناوبة التي فتحتها فقط.", "cash_manager: este turno pertence a outro operador e não foi alterado. Feche apenas o turno que você abriu.", "cash_manager : cette session appartient à un autre caissier et n’a pas été modifiée. Fermez uniquement la vôtre.", "cash_manager: diese Schicht gehört einer anderen Kassenkraft und wurde nicht geändert. Schließe nur deine eigene Schicht.", "cash_manager: эта смена принадлежит другому кассиру и не была изменена. Закрывайте только открытую вами смену."],
     "cashier id": ["id de cajero", "出纳员编号", "कैशियर आईडी", "معرف أمين الصندوق", "id do caixa", "id du caissier", "Kassierer-ID", "id кассира"],
     "closed at": ["cerrado en", "关闭于", "पर बंद", "أغلق في", "fechado em", "fermé à", "geschlossen um", "закрыто в"],
     "difference": ["diferencia", "差异", "अंतर", "الفرق", "diferença", "différence", "Differenz", "разница"],
@@ -16,11 +21,11 @@
     "opening cash": ["efectivo inicial", "期初现金", "प्रारंभिक नकद", "النقد الافتتاحي", "dinheiro inicial", "espèces d'ouverture", "Anfangsbestand", "начальные наличные"],
     "party": ["parte", "主体", "पक्ष", "الطرف", "parte", "partie", "Partei", "сторона"],
     "scope": ["alcance", "范围", "दायरा", "النطاق", "escopo", "portée", "Umfang", "область"],
-    "shift already closed": ["", "", "", "", "", "", "", ""],
-    "shift not found": ["", "", "", "", "", "", "", ""],
+    "shift already closed": ["el turno ya está cerrado", "班次已关闭", "शिफ्ट पहले ही बंद हो चुकी है", "المناوبة مغلقة بالفعل", "turno já fechado", "session déjà clôturée", "Schicht bereits geschlossen", "смена уже закрыта"],
+    "shift not found": ["turno no encontrado", "未找到班次", "शिफ्ट नहीं मिली", "المناوبة غير موجودة", "turno não encontrado", "session introuvable", "Schicht nicht gefunden", "смена не найдена"],
     "side": ["lado", "方向", "पक्ष", "الجانب", "lado", "côté", "Seite", "сторона"],
     "source id": ["id de origen", "来源编号", "स्रोत आईडी", "معرف المصدر", "id de origem", "id source", "Quell-ID", "id источника"],
     "source type": ["tipo de origen", "来源类型", "स्रोत प्रकार", "نوع المصدر", "tipo de origem", "type de source", "Quelltyp", "тип источника"],
-    "validation failed": ["", "", "", "", "", "", "", ""]
+    "validation failed": ["validación fallida", "验证失败", "सत्यापन विफल रहा", "فشل التحقق", "falha na validação", "échec de validation", "Validierung fehlgeschlagen", "ошибка проверки"]
   }
 }

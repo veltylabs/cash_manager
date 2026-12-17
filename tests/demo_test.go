@@ -3,16 +3,13 @@
 package tests
 
 import (
-	"github.com/veltylabs/cash_manager/seed"
 	"testing"
+
+	"github.com/veltylabs/cash_manager/seed"
+	"webtyp.com/layout/app/demotest"
 )
 
-func TestDemo_Valid(t *testing.T) {
-	demo, err := seed.Demo()
-	if err != nil {
-		t.Fatalf("Demo() err = %v", err)
-	}
-	if demo.Label == "" {
-		t.Errorf("Demo() returned empty label")
-	}
+// Cada caso de la demo abre y muestra sus pantallas en el navegador.
+func TestDemo_EveryCaseOpens(t *testing.T) {
+	demotest.EveryCase(t, seed.Demo)
 }

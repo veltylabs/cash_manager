@@ -10,7 +10,7 @@ import (
 )
 
 const ID = "cash_manager"
-const Label = "Caja"
+const Label = "Cash register"
 
 const descCash lang.Text = "Cash shift management, cash register opening and closing, and financial fact audits."
 
