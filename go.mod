@@ -8,7 +8,7 @@ require (
 	webtyp.com/events v0.1.23
 	webtyp.com/fmt v1.0.5
 	webtyp.com/lang v0.1.25
-	webtyp.com/layout v0.3.196
+	webtyp.com/layout v0.3.197
 	webtyp.com/model v0.2.37
 	webtyp.com/money v0.2.0
 	webtyp.com/orm v0.12.78
@@ -26,7 +26,7 @@ require (
 	webtyp.com/buildassets v0.0.1 // indirect
 	webtyp.com/calendar v0.1.1 // indirect
 	webtyp.com/color v0.1.20 // indirect
-	webtyp.com/components v0.8.102 // indirect
+	webtyp.com/components v0.8.103 // indirect
 	webtyp.com/country v0.0.6 // indirect
 	webtyp.com/crypto v0.0.34 // indirect
 	webtyp.com/css v0.4.44 // indirect
