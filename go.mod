@@ -8,7 +8,7 @@ require (
 	webtyp.com/events v0.1.23
 	webtyp.com/fmt v1.0.5
 	webtyp.com/lang v0.1.25
-	webtyp.com/layout v0.3.199
+	webtyp.com/layout v0.3.200
 	webtyp.com/model v0.2.37
 	webtyp.com/money v0.2.0
 	webtyp.com/orm v0.12.78
@@ -23,13 +23,10 @@ require (
 	webtyp.com/await v0.1.2 // indirect
 	webtyp.com/backoff v0.2.5 // indirect
 	webtyp.com/base64 v0.0.6 // indirect
-	webtyp.com/buildassets v0.0.1 // indirect
 	webtyp.com/calendar v0.1.1 // indirect
-	webtyp.com/color v0.1.20 // indirect
 	webtyp.com/components v0.8.103 // indirect
 	webtyp.com/country v0.0.6 // indirect
 	webtyp.com/crypto v0.0.34 // indirect
-	webtyp.com/css v0.4.44 // indirect
 	webtyp.com/definitioncheck v0.0.18 // indirect
 	webtyp.com/document v0.0.7 // indirect
 	webtyp.com/dom v0.13.47 // indirect
@@ -39,8 +36,7 @@ require (
 	webtyp.com/filepath v0.1.3 // indirect
 	webtyp.com/files v0.0.4 // indirect
 	webtyp.com/filetype v0.1.5 // indirect
-	webtyp.com/font v0.0.8 // indirect
-	webtyp.com/form v0.4.95 // indirect
+	webtyp.com/form v0.4.99 // indirect
 	webtyp.com/gamepad v0.0.4 // indirect
 	webtyp.com/html v0.0.42 // indirect
 	webtyp.com/icons v0.0.62 // indirect
@@ -56,5 +52,4 @@ require (
 	webtyp.com/securityevent v0.0.12 // indirect
 	webtyp.com/svg v0.3.56 // indirect
 	webtyp.com/widget v0.6.61 // indirect
-	webtyp.com/widgetstyle v0.0.11 // indirect
 )
