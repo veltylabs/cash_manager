@@ -8,7 +8,7 @@ require (
 	webtyp.com/events v0.1.25
 	webtyp.com/fmt v1.0.6
 	webtyp.com/lang v0.1.30
-	webtyp.com/layout v0.4.7
+	webtyp.com/layout v0.4.8
 	webtyp.com/model v0.3.2
 	webtyp.com/money v0.2.16
 	webtyp.com/orm v0.12.88
@@ -45,8 +45,8 @@ require (
 	webtyp.com/input v0.2.25 // indirect
 	webtyp.com/js v0.1.15 // indirect
 	webtyp.com/json v0.5.40 // indirect
-	webtyp.com/jsvalue v0.1.29 // indirect
-	webtyp.com/media v0.0.66 // indirect
+	webtyp.com/jsvalue v0.1.30 // indirect
+	webtyp.com/media v0.0.67 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/preferences v0.0.45 // indirect
 	webtyp.com/print v0.0.7 // indirect
